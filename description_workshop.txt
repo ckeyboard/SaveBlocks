@@ -1,0 +1,1 @@
+Adds 'save' blocks to the game. These allow players to teleport back where they left off, saving a lot of time. Requires 1 teleport potion per use, and can not be used while a boss is active. Can be crafted with a dirt block.

@@ -1,0 +1,34 @@
+Items: {
+	BlueSaveBlock: {
+		DisplayName: Blue Save Block
+		Tooltip: ""
+	}
+
+	BlueSaveBlockItem: {
+		DisplayName: Blue Save Block
+		Tooltip: ""
+	}
+
+	BlueSaveButton: {
+		DisplayName: Blue Save Button
+		Tooltip:
+			'''
+			Consumes a teleport potion to return to a blue save block.
+			Can not be used when a boss monster is a alive.
+			'''
+	}
+
+	RedSaveBlockItem: {
+		DisplayName: Red Save Block
+		Tooltip: ""
+	}
+
+	RedSaveButton: {
+		DisplayName: Red Save Button
+		Tooltip:
+			'''
+			Consumes a teleport potion to return to a red save block.
+			Can not be used when a boss monster is a alive.
+			'''
+	}
+}
